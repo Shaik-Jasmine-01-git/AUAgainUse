@@ -1,0 +1,80 @@
+*{
+    box-sizing:border-box;
+    margin:5px;
+    padding:4px;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:#c8bbe6;
+    color:#0c0225;
+    margin:auto;
+}
+header {
+    background-color: #d1baf6;
+    padding: 1.5px;
+    display: flex;
+    justify-content: space-between;
+}
+.na{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 0.8rem;
+    font-size:16px;
+}
+a{
+    text-decoration: none;
+    margin-right: 1rem;
+    color:#222;
+}
+a:hover{
+    text-decoration: underline;
+    font-size:18px;
+}
+/* @media(max-width: 660px){
+    nav {
+        position: fixed;
+        flex-direction: column;
+    }
+    .hero h1{font-size: 1.8rem;}
+} */
+.logo {
+    display: flex;
+    align-items: left;
+    gap: 5px;
+}
+.NAME{
+    font-size: 50px;
+    font-weight: bold;
+
+}
+.desc{
+    margin-top: 30px;
+    font-size: 20px;
+    word-spacing: 1.5px;
+    text-align: center;
+    margin-right: 58%;
+    line-height: 1.5;
+}
+button{
+    border:1px solid #95b9ee;
+    padding: 10px 20px;
+    cursor:pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius:20px;
+    background-color: #530aff;
+    align-items: center;
+}
+.hero-content{
+    display:block;
+    text-align: left;
+    justify-content: left;
+    /* margin: 0 16%; */
+}
+.hero{
+    background-image:url('/home/user/RGUKT NUZVID/IT WALLAH/web technologies/start_up/home_page_bg.png');
+    background-position: center 70%;
+}
