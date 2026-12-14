@@ -75,6 +75,6 @@ button{
     /* margin: 0 16%; */
 }
 .hero{
-    background-image:url('/home/user/RGUKT NUZVID/IT WALLAH/web technologies/start_up/home_page_bg.png');
+    background-image: url("assets/home_page_bg.png");
     background-position: center 70%;
 }
